@@ -1,0 +1,6 @@
+order_number,scheduled_days,shipping_mode,order_quantity,sales,discount_rate,order_region,category_name,current_status
+ORD-1048,3,Standard Class,12,4820,0.05,South Asia,Industrial Components,monitoring
+ORD-1054,2,Second Class,8,3290,0.03,Western Europe,Electronics,monitoring
+ORD-1061,4,Standard Class,20,7590,0.08,Central America,Mechanical Parts,monitoring
+ORD-1068,1,First Class,6,2410,0.02,South Asia,Precision Parts,monitoring
+ORD-1072,3,Standard Class,16,6150,0.04,Southeast Asia,Industrial Components,monitoring

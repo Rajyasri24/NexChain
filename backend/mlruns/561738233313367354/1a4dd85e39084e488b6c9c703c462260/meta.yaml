@@ -1,0 +1,14 @@
+artifact_uri: file:///app/mlruns/561738233313367354/1a4dd85e39084e488b6c9c703c462260/artifacts
+end_time: 1791125564417
+entry_point_name: ''
+experiment_id: '561738233313367354'
+lifecycle_stage: active
+run_id: 1a4dd85e39084e488b6c9c703c462260
+run_name: rare-goose-316
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1791125561606
+status: 3
+tags: []
+user_id: root

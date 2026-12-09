@@ -1,0 +1,101 @@
+order_number,scheduled_days,shipping_mode,order_quantity,sales,discount_rate,order_region,category_name
+ORD-1001,2,Second Class,7,2137,0.02,West India,Electronics
+ORD-1002,3,First Class,10,2474,0.04,North India,Mechanical Parts
+ORD-1003,4,Same Day,13,2811,0.06,East India,Precision Parts
+ORD-1004,5,Standard Class,16,3148,0.08,Southeast Asia,Electricals
+ORD-1005,1,Second Class,19,3485,0.1,Western Europe,Packaging
+ORD-1006,2,First Class,22,3822,0.0,South India,Industrial Components
+ORD-1007,3,Same Day,25,4159,0.02,West India,Electronics
+ORD-1008,4,Standard Class,28,4496,0.04,North India,Mechanical Parts
+ORD-1009,5,Second Class,31,4833,0.06,East India,Precision Parts
+ORD-1010,1,First Class,6,5170,0.08,Southeast Asia,Electricals
+ORD-1011,2,Same Day,9,5507,0.1,Western Europe,Packaging
+ORD-1012,3,Standard Class,12,5844,0.0,South India,Industrial Components
+ORD-1013,4,Second Class,15,6181,0.02,West India,Electronics
+ORD-1014,5,First Class,18,6518,0.04,North India,Mechanical Parts
+ORD-1015,1,Same Day,21,6855,0.06,East India,Precision Parts
+ORD-1016,2,Standard Class,24,7192,0.08,Southeast Asia,Electricals
+ORD-1017,3,Second Class,27,7529,0.1,Western Europe,Packaging
+ORD-1018,4,First Class,30,7866,0.0,South India,Industrial Components
+ORD-1019,5,Same Day,5,8203,0.02,West India,Electronics
+ORD-1020,1,Standard Class,8,8540,0.04,North India,Mechanical Parts
+ORD-1021,2,Second Class,11,8877,0.06,East India,Precision Parts
+ORD-1022,3,First Class,14,9214,0.08,Southeast Asia,Electricals
+ORD-1023,4,Same Day,17,9551,0.1,Western Europe,Packaging
+ORD-1024,5,Standard Class,20,9888,0.0,South India,Industrial Components
+ORD-1025,1,Second Class,23,10225,0.02,West India,Electronics
+ORD-1026,2,First Class,26,10562,0.04,North India,Mechanical Parts
+ORD-1027,3,Same Day,29,10899,0.06,East India,Precision Parts
+ORD-1028,4,Standard Class,4,11236,0.08,Southeast Asia,Electricals
+ORD-1029,5,Second Class,7,11573,0.1,Western Europe,Packaging
+ORD-1030,1,First Class,10,11910,0.0,South India,Industrial Components
+ORD-1031,2,Same Day,13,12247,0.02,West India,Electronics
+ORD-1032,3,Standard Class,16,12584,0.04,North India,Mechanical Parts
+ORD-1033,4,Second Class,19,12921,0.06,East India,Precision Parts
+ORD-1034,5,First Class,22,13258,0.08,Southeast Asia,Electricals
+ORD-1035,1,Same Day,25,13595,0.1,Western Europe,Packaging
+ORD-1036,2,Standard Class,28,13932,0.0,South India,Industrial Components
+ORD-1037,3,Second Class,31,14269,0.02,West India,Electronics
+ORD-1038,4,First Class,6,2106,0.04,North India,Mechanical Parts
+ORD-1039,5,Same Day,9,2443,0.06,East India,Precision Parts
+ORD-1040,1,Standard Class,12,2780,0.08,Southeast Asia,Electricals
+ORD-1041,2,Second Class,15,3117,0.1,Western Europe,Packaging
+ORD-1042,3,First Class,18,3454,0.0,South India,Industrial Components
+ORD-1043,4,Same Day,21,3791,0.02,West India,Electronics
+ORD-1044,5,Standard Class,24,4128,0.04,North India,Mechanical Parts
+ORD-1045,1,Second Class,27,4465,0.06,East India,Precision Parts
+ORD-1046,2,First Class,30,4802,0.08,Southeast Asia,Electricals
+ORD-1047,3,Same Day,5,5139,0.1,Western Europe,Packaging
+ORD-1048,4,Standard Class,8,5476,0.0,South India,Industrial Components
+ORD-1049,5,Second Class,11,5813,0.02,West India,Electronics
+ORD-1050,1,First Class,14,6150,0.04,North India,Mechanical Parts
+ORD-1051,2,Same Day,17,6487,0.06,East India,Precision Parts
+ORD-1052,3,Standard Class,20,6824,0.08,Southeast Asia,Electricals
+ORD-1053,4,Second Class,23,7161,0.1,Western Europe,Packaging
+ORD-1054,5,First Class,26,7498,0.0,South India,Industrial Components
+ORD-1055,1,Same Day,29,7835,0.02,West India,Electronics
+ORD-1056,2,Standard Class,4,8172,0.04,North India,Mechanical Parts
+ORD-1057,3,Second Class,7,8509,0.06,East India,Precision Parts
+ORD-1058,4,First Class,10,8846,0.08,Southeast Asia,Electricals
+ORD-1059,5,Same Day,13,9183,0.1,Western Europe,Packaging
+ORD-1060,1,Standard Class,16,9520,0.0,South India,Industrial Components
+ORD-1061,2,Second Class,19,9857,0.02,West India,Electronics
+ORD-1062,3,First Class,22,10194,0.04,North India,Mechanical Parts
+ORD-1063,4,Same Day,25,10531,0.06,East India,Precision Parts
+ORD-1064,5,Standard Class,28,10868,0.08,Southeast Asia,Electricals
+ORD-1065,1,Second Class,31,11205,0.1,Western Europe,Packaging
+ORD-1066,2,First Class,6,11542,0.0,South India,Industrial Components
+ORD-1067,3,Same Day,9,11879,0.02,West India,Electronics
+ORD-1068,4,Standard Class,12,12216,0.04,North India,Mechanical Parts
+ORD-1069,5,Second Class,15,12553,0.06,East India,Precision Parts
+ORD-1070,1,First Class,18,12890,0.08,Southeast Asia,Electricals
+ORD-1071,2,Same Day,21,13227,0.1,Western Europe,Packaging
+ORD-1072,3,Standard Class,24,13564,0.0,South India,Industrial Components
+ORD-1073,4,Second Class,27,13901,0.02,West India,Electronics
+ORD-1074,5,First Class,30,14238,0.04,North India,Mechanical Parts
+ORD-1075,1,Same Day,5,2075,0.06,East India,Precision Parts
+ORD-1076,2,Standard Class,8,2412,0.08,Southeast Asia,Electricals
+ORD-1077,3,Second Class,11,2749,0.1,Western Europe,Packaging
+ORD-1078,4,First Class,14,3086,0.0,South India,Industrial Components
+ORD-1079,5,Same Day,17,3423,0.02,West India,Electronics
+ORD-1080,1,Standard Class,20,3760,0.04,North India,Mechanical Parts
+ORD-1081,2,Second Class,23,4097,0.06,East India,Precision Parts
+ORD-1082,3,First Class,26,4434,0.08,Southeast Asia,Electricals
+ORD-1083,4,Same Day,29,4771,0.1,Western Europe,Packaging
+ORD-1084,5,Standard Class,4,5108,0.0,South India,Industrial Components
+ORD-1085,1,Second Class,7,5445,0.02,West India,Electronics
+ORD-1086,2,First Class,10,5782,0.04,North India,Mechanical Parts
+ORD-1087,3,Same Day,13,6119,0.06,East India,Precision Parts
+ORD-1088,4,Standard Class,16,6456,0.08,Southeast Asia,Electricals
+ORD-1089,5,Second Class,19,6793,0.1,Western Europe,Packaging
+ORD-1090,1,First Class,22,7130,0.0,South India,Industrial Components
+ORD-1091,2,Same Day,25,7467,0.02,West India,Electronics
+ORD-1092,3,Standard Class,28,7804,0.04,North India,Mechanical Parts
+ORD-1093,4,Second Class,31,8141,0.06,East India,Precision Parts
+ORD-1094,5,First Class,6,8478,0.08,Southeast Asia,Electricals
+ORD-1095,1,Same Day,9,8815,0.1,Western Europe,Packaging
+ORD-1096,2,Standard Class,12,9152,0.0,South India,Industrial Components
+ORD-1097,3,Second Class,15,9489,0.02,West India,Electronics
+ORD-1098,4,First Class,18,9826,0.04,North India,Mechanical Parts
+ORD-1099,5,Same Day,21,10163,0.06,East India,Precision Parts
+ORD-1100,1,Standard Class,24,10500,0.08,Southeast Asia,Electricals

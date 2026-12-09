@@ -1,0 +1,10 @@
+ImportError while loading conftest '/mnt/data/nexwork/nexchain_agentic_platform/backend/tests/conftest.py'.
+tests/conftest.py:14: in <module>
+    from app.main import app
+app/main.py:3: in <module>
+    from app.api import auth, app_pages, admin, data_management
+app/api/auth.py:5: in <module>
+    from app.core.security import COOKIE_NAME, create_access_token, get_current_user, verify_password
+app/core/security.py:5: in <module>
+    from jose import JWTError, jwt
+E   ModuleNotFoundError: No module named 'jose'

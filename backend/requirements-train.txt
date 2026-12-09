@@ -1,0 +1,7 @@
+-r requirements-runtime.txt
+scikit-learn==1.8.0
+optuna==4.6.0
+mlflow==3.6.0
+duckdb==1.4.2
+pyarrow==22.0.0
+pandas==2.3.3

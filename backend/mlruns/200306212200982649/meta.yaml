@@ -1,0 +1,6 @@
+artifact_location: file:///app/mlruns/200306212200982649
+creation_time: 1791180754712
+experiment_id: '200306212200982649'
+last_update_time: 1791180754712
+lifecycle_stage: active
+name: nexchain_final_lightgbm

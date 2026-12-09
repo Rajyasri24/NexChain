@@ -1,0 +1,101 @@
+client_code,name,destination,contact_name,contact_email,service_window_start,service_window_end,priority,lat,lon,active
+CL-001,Whitefield Client Site 001,Whitefield Site 001,Receiving Desk 001,site001@example.com,08:30,18:00,NORMAL,12.994592,77.756687,true
+CL-002,Electronic City Client Site 002,Electronic City Site 002,Receiving Desk 002,site002@example.com,08:30,18:00,HIGH,12.833511,77.655578,true
+CL-003,Peenya Client Site 003,Peenya Site 003,Receiving Desk 003,site003@example.com,09:00,18:00,HIGH,13.006355,77.501852,true
+CL-004,Hosur Client Site 004,Hosur Site 004,Receiving Desk 004,site004@example.com,08:30,17:00,CRITICAL,12.753253,77.837013,true
+CL-005,Bommasandra Client Site 005,Bommasandra Site 005,Receiving Desk 005,site005@example.com,08:30,18:00,NORMAL,12.835962,77.715415,true
+CL-006,Hoskote Client Site 006,Hoskote Site 006,Receiving Desk 006,site006@example.com,09:00,18:00,NORMAL,13.053203,77.799349,true
+CL-007,Devanahalli Client Site 007,Devanahalli Site 007,Receiving Desk 007,site007@example.com,08:30,18:00,HIGH,13.228247,77.690307,true
+CL-008,Bidadi Client Site 008,Bidadi Site 008,Receiving Desk 008,site008@example.com,08:30,17:00,HIGH,12.820079,77.371975,true
+CL-009,Nelamangala Client Site 009,Nelamangala Site 009,Receiving Desk 009,site009@example.com,09:00,18:00,CRITICAL,13.109719,77.40979,true
+CL-010,Hebbal Client Site 010,Hebbal Site 010,Receiving Desk 010,site010@example.com,08:30,18:00,NORMAL,13.011765,77.619686,true
+CL-011,Whitefield Client Site 011,Whitefield Site 011,Receiving Desk 011,site011@example.com,08:30,18:00,NORMAL,12.966075,77.745947,true
+CL-012,Electronic City Client Site 012,Electronic City Site 012,Receiving Desk 012,site012@example.com,09:00,17:00,HIGH,12.864895,77.652146,true
+CL-013,Peenya Client Site 013,Peenya Site 013,Receiving Desk 013,site013@example.com,08:30,18:00,HIGH,13.026784,77.510756,true
+CL-014,Hosur Client Site 014,Hosur Site 014,Receiving Desk 014,site014@example.com,08:30,18:00,CRITICAL,12.716605,77.845209,true
+CL-015,Bommasandra Client Site 015,Bommasandra Site 015,Receiving Desk 015,site015@example.com,09:00,18:00,NORMAL,12.824976,77.710895,true
+CL-016,Hoskote Client Site 016,Hoskote Site 016,Receiving Desk 016,site016@example.com,08:30,17:00,NORMAL,13.092682,77.788735,true
+CL-017,Devanahalli Client Site 017,Devanahalli Site 017,Receiving Desk 017,site017@example.com,08:30,18:00,HIGH,13.229059,77.689148,true
+CL-018,Bidadi Client Site 018,Bidadi Site 018,Receiving Desk 018,site018@example.com,09:00,18:00,HIGH,12.780391,77.381969,true
+CL-019,Nelamangala Client Site 019,Nelamangala Site 019,Receiving Desk 019,site019@example.com,08:30,18:00,CRITICAL,13.119133,77.416295,true
+CL-020,Hebbal Client Site 020,Hebbal Site 020,Receiving Desk 020,site020@example.com,08:30,17:00,NORMAL,13.049027,77.613173,true
+CL-021,Whitefield Client Site 021,Whitefield Site 021,Receiving Desk 021,site021@example.com,09:00,18:00,NORMAL,12.947058,77.735957,true
+CL-022,Electronic City Client Site 022,Electronic City Site 022,Receiving Desk 022,site022@example.com,08:30,18:00,HIGH,12.832533,77.653314,true
+CL-023,Peenya Client Site 023,Peenya Site 023,Receiving Desk 023,site023@example.com,08:30,18:00,HIGH,13.05414,77.521371,true
+CL-024,Hosur Client Site 024,Hosur Site 024,Receiving Desk 024,site024@example.com,09:00,17:00,CRITICAL,12.741917,77.849719,true
+CL-025,Bommasandra Client Site 025,Bommasandra Site 025,Receiving Desk 025,site025@example.com,08:30,18:00,NORMAL,12.791098,77.702693,true
+CL-026,Hoskote Client Site 026,Hoskote Site 026,Receiving Desk 026,site026@example.com,08:30,18:00,NORMAL,13.0761,77.779836,true
+CL-027,Devanahalli Client Site 027,Devanahalli Site 027,Receiving Desk 027,site027@example.com,09:00,18:00,HIGH,13.267211,77.692589,true
+CL-028,Bidadi Client Site 028,Bidadi Site 028,Receiving Desk 028,site028@example.com,08:30,17:00,HIGH,12.787142,77.392709,true
+CL-029,Nelamangala Client Site 029,Nelamangala Site 029,Receiving Desk 029,site029@example.com,08:30,18:00,CRITICAL,13.079242,77.4186,true
+CL-030,Hebbal Client Site 030,Hebbal Site 030,Receiving Desk 030,site030@example.com,09:00,18:00,NORMAL,13.052556,77.603666,true
+CL-031,Whitefield Client Site 031,Whitefield Site 031,Receiving Desk 031,site031@example.com,08:30,18:00,NORMAL,12.98604,77.728566,true
+CL-032,Electronic City Client Site 032,Electronic City Site 032,Receiving Desk 032,site032@example.com,08:30,17:00,HIGH,12.818959,77.658867,true
+CL-033,Peenya Client Site 033,Peenya Site 033,Receiving Desk 033,site033@example.com,09:00,18:00,HIGH,13.018656,77.531733,true
+CL-034,Hosur Client Site 034,Hosur Site 034,Receiving Desk 034,site034@example.com,08:30,18:00,CRITICAL,12.764635,77.84971,true
+CL-035,Bommasandra Client Site 035,Bommasandra Site 035,Receiving Desk 035,site035@example.com,08:30,18:00,NORMAL,12.820728,77.692327,true
+CL-036,Hoskote Client Site 036,Hoskote Site 036,Receiving Desk 036,site036@example.com,09:00,17:00,NORMAL,13.045747,77.7743,true
+CL-037,Devanahalli Client Site 037,Devanahalli Site 037,Receiving Desk 037,site037@example.com,08:30,18:00,HIGH,13.245402,77.699994,true
+CL-038,Bidadi Client Site 038,Bidadi Site 038,Receiving Desk 038,site038@example.com,08:30,18:00,HIGH,12.823115,77.402207,true
+CL-039,Nelamangala Client Site 039,Nelamangala Site 039,Receiving Desk 039,site039@example.com,09:00,18:00,CRITICAL,13.09178,77.416277,true
+CL-040,Hebbal Client Site 040,Hebbal Site 040,Receiving Desk 040,site040@example.com,08:30,17:00,NORMAL,13.013352,77.592925,true
+CL-041,Whitefield Client Site 041,Whitefield Site 041,Receiving Desk 041,site041@example.com,08:30,18:00,NORMAL,12.983604,77.725143,true
+CL-042,Electronic City Client Site 042,Electronic City Site 042,Receiving Desk 042,site042@example.com,09:00,18:00,HIGH,12.858791,77.667776,true
+CL-043,Peenya Client Site 043,Peenya Site 043,Receiving Desk 043,site043@example.com,08:30,18:00,HIGH,13.010828,77.539922,true
+CL-044,Hosur Client Site 044,Hosur Site 044,Receiving Desk 044,site044@example.com,08:30,17:00,CRITICAL,12.726821,77.845182,true
+CL-045,Bommasandra Client Site 045,Bommasandra Site 045,Receiving Desk 045,site045@example.com,09:00,18:00,NORMAL,12.8383,77.681715,true
+CL-046,Hoskote Client Site 046,Hoskote Site 046,Receiving Desk 046,site046@example.com,08:30,18:00,NORMAL,13.079033,77.77315,true
+CL-047,Devanahalli Client Site 047,Devanahalli Site 047,Receiving Desk 047,site047@example.com,08:30,18:00,HIGH,13.219252,77.709991,true
+CL-048,Bidadi Client Site 048,Bidadi Site 048,Receiving Desk 048,site048@example.com,09:00,17:00,HIGH,12.796567,77.408705,true
+CL-049,Nelamangala Client Site 049,Nelamangala Site 049,Receiving Desk 049,site049@example.com,08:30,18:00,CRITICAL,13.124771,77.409756,true
+CL-050,Hebbal Client Site 050,Hebbal Site 050,Receiving Desk 050,site050@example.com,08:30,18:00,NORMAL,13.031398,77.582939,true
+CL-051,Whitefield Client Site 051,Whitefield Site 051,Receiving Desk 051,site051@example.com,09:00,18:00,NORMAL,12.945963,77.726321,true
+CL-052,Electronic City Client Site 052,Electronic City Site 052,Receiving Desk 052,site052@example.com,08:30,17:00,HIGH,12.850444,77.678393,true
+CL-053,Peenya Client Site 053,Peenya Site 053,Receiving Desk 053,site053@example.com,08:30,18:00,HIGH,13.05062,77.544424,true
+CL-054,Hosur Client Site 054,Hosur Site 054,Receiving Desk 054,site054@example.com,09:00,18:00,CRITICAL,12.724913,77.836974,true
+CL-055,Bommasandra Client Site 055,Bommasandra Site 055,Receiving Desk 055,site055@example.com,08:30,18:00,NORMAL,12.799,77.672821,true
+CL-056,Hoskote Client Site 056,Hoskote Site 056,Receiving Desk 056,site056@example.com,08:30,17:00,NORMAL,13.091068,77.776601,true
+CL-057,Devanahalli Client Site 057,Devanahalli Site 057,Receiving Desk 057,site057@example.com,09:00,18:00,HIGH,13.255452,77.72073,true
+CL-058,Bidadi Client Site 058,Bidadi Site 058,Receiving Desk 058,site058@example.com,08:30,18:00,HIGH,12.775204,77.411,true
+CL-059,Nelamangala Client Site 059,Nelamangala Site 059,Receiving Desk 059,site059@example.com,08:30,18:00,CRITICAL,13.094077,77.400245,true
+CL-060,Hebbal Client Site 060,Hebbal Site 060,Receiving Desk 060,site060@example.com,09:00,17:00,NORMAL,13.060671,77.575555,true
+CL-061,Whitefield Client Site 061,Whitefield Site 061,Receiving Desk 061,site061@example.com,08:30,18:00,NORMAL,12.969114,77.731882,true
+CL-062,Electronic City Client Site 062,Electronic City Site 062,Receiving Desk 062,site062@example.com,08:30,18:00,HIGH,12.815206,77.688752,true
+CL-063,Peenya Client Site 063,Peenya Site 063,Receiving Desk 063,site063@example.com,09:00,18:00,HIGH,13.036549,77.544405,true
+CL-064,Hosur Client Site 064,Hosur Site 064,Receiving Desk 064,site064@example.com,08:30,17:00,CRITICAL,12.763777,77.826605,true
+CL-065,Bommasandra Client Site 065,Bommasandra Site 065,Receiving Desk 065,site065@example.com,08:30,18:00,NORMAL,12.803055,77.667293,true
+CL-066,Hoskote Client Site 066,Hoskote Site 066,Receiving Desk 066,site066@example.com,09:00,18:00,NORMAL,13.051158,77.784012,true
+CL-067,Devanahalli Client Site 067,Devanahalli Site 067,Receiving Desk 067,site067@example.com,08:30,18:00,HIGH,13.26168,77.730224,true
+CL-068,Bidadi Client Site 068,Bidadi Site 068,Receiving Desk 068,site068@example.com,08:30,17:00,HIGH,12.813508,77.408667,true
+CL-069,Nelamangala Client Site 069,Nelamangala Site 069,Receiving Desk 069,site069@example.com,09:00,18:00,CRITICAL,13.077978,77.389503,true
+CL-070,Hebbal Client Site 070,Hebbal Site 070,Receiving Desk 070,site070@example.com,08:30,18:00,NORMAL,13.026515,77.572141,true
+CL-071,Whitefield Client Site 071,Whitefield Site 071,Receiving Desk 071,site071@example.com,08:30,18:00,NORMAL,12.994015,77.740797,true
+CL-072,Electronic City Client Site 072,Electronic City Site 072,Receiving Desk 072,site072@example.com,09:00,17:00,HIGH,12.842945,77.696936,true
+CL-073,Peenya Client Site 073,Peenya Site 073,Receiving Desk 073,site073@example.com,08:30,18:00,HIGH,13.004501,77.539868,true
+CL-074,Hosur Client Site 074,Hosur Site 074,Receiving Desk 074,site074@example.com,08:30,18:00,CRITICAL,12.744297,77.815994,true
+CL-075,Bommasandra Client Site 075,Bommasandra Site 075,Receiving Desk 075,site075@example.com,09:00,18:00,NORMAL,12.840124,77.666153,true
+CL-076,Hoskote Client Site 076,Hoskote Site 076,Receiving Desk 076,site076@example.com,08:30,17:00,NORMAL,13.061087,77.794013,true
+CL-077,Devanahalli Client Site 077,Devanahalli Site 077,Receiving Desk 077,site077@example.com,08:30,18:00,HIGH,13.222053,77.736714,true
+CL-078,Bidadi Client Site 078,Bidadi Site 078,Receiving Desk 078,site078@example.com,09:00,18:00,HIGH,12.813791,77.402139,true
+CL-079,Nelamangala Client Site 079,Nelamangala Site 079,Receiving Desk 079,site079@example.com,08:30,18:00,CRITICAL,13.117532,77.37952,true
+CL-080,Hebbal Client Site 080,Hebbal Site 080,Receiving Desk 080,site080@example.com,08:30,17:00,NORMAL,13.016039,77.573328,true
+CL-081,Whitefield Client Site 081,Whitefield Site 081,Receiving Desk 081,site081@example.com,09:00,18:00,NORMAL,12.95716,77.751415,true
+CL-082,Electronic City Client Site 082,Electronic City Site 082,Receiving Desk 082,site082@example.com,08:30,18:00,HIGH,12.862918,77.701429,true
+CL-083,Peenya Client Site 083,Peenya Site 083,Receiving Desk 083,site083@example.com,08:30,18:00,HIGH,13.036208,77.531654,true
+CL-084,Hosur Client Site 084,Hosur Site 084,Receiving Desk 084,site084@example.com,09:00,17:00,CRITICAL,12.716153,77.807106,true
+CL-085,Bommasandra Client Site 085,Bommasandra Site 085,Receiving Desk 085,site085@example.com,08:30,18:00,NORMAL,12.815668,77.669612,true
+CL-086,Hoskote Client Site 086,Hoskote Site 086,Receiving Desk 086,site086@example.com,08:30,18:00,NORMAL,13.095532,77.804752,true
+CL-087,Devanahalli Client Site 087,Devanahalli Site 087,Receiving Desk 087,site087@example.com,09:00,18:00,HIGH,13.237633,77.739,true
+CL-088,Bidadi Client Site 088,Bidadi Site 088,Receiving Desk 088,site088@example.com,08:30,17:00,HIGH,12.775331,77.392623,true
+CL-089,Nelamangala Client Site 089,Nelamangala Site 089,Receiving Desk 089,site089@example.com,08:30,18:00,CRITICAL,13.111864,77.372144,true
+CL-090,Hebbal Client Site 090,Hebbal Site 090,Receiving Desk 090,site090@example.com,09:00,18:00,NORMAL,13.05596,77.578898,true
+CL-091,Whitefield Client Site 091,Whitefield Site 091,Receiving Desk 091,site091@example.com,08:30,18:00,NORMAL,12.952541,77.761772,true
+CL-092,Electronic City Client Site 092,Electronic City Site 092,Receiving Desk 092,site092@example.com,08:30,17:00,HIGH,12.824187,77.7014,true
+CL-093,Peenya Client Site 093,Peenya Site 093,Receiving Desk 093,site093@example.com,09:00,18:00,HIGH,13.050808,77.521282,true
+CL-094,Hosur Client Site 094,Hosur Site 094,Receiving Desk 094,site094@example.com,08:30,18:00,CRITICAL,12.751122,77.801586,true
+CL-095,Bommasandra Client Site 095,Bommasandra Site 095,Receiving Desk 095,site095@example.com,08:30,18:00,NORMAL,12.792058,77.677031,true
+CL-096,Hoskote Client Site 096,Hoskote Site 096,Receiving Desk 096,site096@example.com,09:00,17:00,NORMAL,13.066648,77.814241,true
+CL-097,Devanahalli Client Site 097,Devanahalli Site 097,Receiving Desk 097,site097@example.com,08:30,18:00,HIGH,13.268686,77.736658,true
+CL-098,Bidadi Client Site 098,Bidadi Site 098,Receiving Desk 098,site098@example.com,08:30,18:00,HIGH,12.796214,77.381881,true
+CL-099,Nelamangala Client Site 099,Nelamangala Site 099,Receiving Desk 099,site099@example.com,09:00,18:00,CRITICAL,13.075429,77.368738,true
+CL-100,Hebbal Client Site 100,Hebbal Site 100,Receiving Desk 100,site100@example.com,08:30,17:00,NORMAL,13.044466,77.587818,true

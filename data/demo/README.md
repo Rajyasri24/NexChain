@@ -1,0 +1,1 @@
+Small demo records are seeded automatically by the backend so the UI is usable immediately. The CSV files here document the canonical shape and can be replaced with real/public dataset mappings later.

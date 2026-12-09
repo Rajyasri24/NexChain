@@ -1,0 +1,79 @@
+{
+  "shipping_mode_mean_baseline": {
+    "mae": 0.6874296392072999,
+    "rmse": 0.8827864433622878,
+    "r2": 0.2676007614802476,
+    "within_6h_pct": 19.428063656191938,
+    "within_12h_pct": 33.637612084982635,
+    "within_18h_pct": 72.98650941109945,
+    "within_24h_pct": 77.05792067210598,
+    "median_abs_error_days": 0.6003050787249381,
+    "p90_abs_error_days": 1.3996949212750618,
+    "mean_error_days": 0.011930202887455606
+  },
+  "candidate_metrics": {
+    "direct_delay": {
+      "mae": 0.6322778604613,
+      "rmse": 1.0384215412912257,
+      "r2": -0.013407119362784048,
+      "within_6h_pct": 58.47806769529041,
+      "within_12h_pct": 58.55077146780838,
+      "within_18h_pct": 58.69617901284433,
+      "within_24h_pct": 76.94482591485581,
+      "median_abs_error_days": 0.015232956567782029,
+      "p90_abs_error_days": 1.9886363671794403,
+      "mean_error_days": -0.44415517380672664
+    },
+    "signed_then_clipped": {
+      "mae": 0.6296317346718954,
+      "rmse": 1.0296563176471933,
+      "r2": 0.0036288346955464235,
+      "within_6h_pct": 55.925357460214876,
+      "within_12h_pct": 58.56692786170127,
+      "within_18h_pct": 61.3135148234914,
+      "within_24h_pct": 76.62977623394458,
+      "median_abs_error_days": 0.011728909726653622,
+      "p90_abs_error_days": 1.9919314873968552,
+      "mean_error_days": -0.43369415668649736
+    },
+    "actual_duration_then_subtract_schedule": {
+      "mae": 0.6578214378629628,
+      "rmse": 1.045335437044556,
+      "r2": -0.026946739119624308,
+      "within_6h_pct": 55.97382664189353,
+      "within_12h_pct": 55.97382664189353,
+      "within_18h_pct": 55.97382664189353,
+      "within_24h_pct": 71.87171823249051,
+      "median_abs_error_days": 3.7218114261605706e-06,
+      "p90_abs_error_days": 2.0,
+      "mean_error_days": -0.2702176288477187
+    },
+    "blend": {
+      "mae": 0.6280923040318943,
+      "rmse": 1.0232528980427147,
+      "r2": 0.015983138566970756,
+      "within_6h_pct": 55.901122869375556,
+      "within_12h_pct": 58.56692786170127,
+      "within_18h_pct": 61.34582761127716,
+      "within_24h_pct": 75.40189029808548,
+      "median_abs_error_days": 0.01055601875398826,
+      "p90_abs_error_days": 1.9927383386571698,
+      "mean_error_days": -0.4173465039026195
+    }
+  },
+  "selected": {
+    "mae": 0.6280923040318943,
+    "rmse": 1.0232528980427147,
+    "r2": 0.015983138566970756,
+    "within_6h_pct": 55.901122869375556,
+    "within_12h_pct": 58.56692786170127,
+    "within_18h_pct": 61.34582761127716,
+    "within_24h_pct": 75.40189029808548,
+    "median_abs_error_days": 0.01055601875398826,
+    "p90_abs_error_days": 1.9927383386571698,
+    "mean_error_days": -0.4173465039026195,
+    "mae_ci95_low": 0.6154146239684454,
+    "mae_ci95_high": 0.6413845797969846
+  },
+  "relative_mae_improvement_vs_shipping_mode_baseline_pct": 8.631768517259404
+}

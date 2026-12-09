@@ -1,0 +1,42 @@
+{
+  "name": "nexchain-ui",
+  "private": true,
+  "version": "5.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -p tsconfig.app.json --noEmit",
+    "security:audit": "npm audit --audit-level=high",
+    "test": "node --test tests/*.test.mjs",
+    "test:components": "vitest run tests/components.test.tsx"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.5",
+    "@tanstack/react-table": "^8.21.3",
+    "lucide-react": "^0.545.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "react-hook-form": "^7.65.0",
+    "react-router-dom": "^7.9.4",
+    "recharts": "^3.2.1",
+    "zod": "^4.1.12",
+    "@hookform/resolvers": "^5.2.2",
+    "leaflet": "^1.9.4",
+    "react-leaflet": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.16",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.4",
+    "typescript": "^5.9.3",
+    "vite": "^7.1.9",
+    "@types/leaflet": "^1.9.21",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=26.13.0 <27",
+    "npm": ">=11"
+  }
+}

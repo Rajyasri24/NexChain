@@ -1,0 +1,43 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+runtime/
+
+# Large raw training datasets
+backend/data/raw/
+
+# Temporary files and backups
+.DS_Store
+*.zip
+*.mp4
+*.bak
+backups/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Generated testing output
+playwright-report/
+test-results/
+.coverage

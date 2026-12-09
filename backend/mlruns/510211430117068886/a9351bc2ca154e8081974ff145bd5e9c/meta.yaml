@@ -1,0 +1,14 @@
+artifact_uri: file:///app/mlruns/510211430117068886/a9351bc2ca154e8081974ff145bd5e9c/artifacts
+end_time: 1791008126909
+entry_point_name: ''
+experiment_id: '510211430117068886'
+lifecycle_stage: active
+run_id: a9351bc2ca154e8081974ff145bd5e9c
+run_name: bouncy-roo-461
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1791008125241
+status: 3
+tags: []
+user_id: root

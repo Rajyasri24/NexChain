@@ -1,0 +1,14 @@
+
+> nexchain-ui@5.0.0 test:components
+> vitest run tests/components.test.tsx
+
+
+ RUN  v3.2.7 /app
+
+ ✓ tests/components.test.tsx (5 tests) 68ms
+
+ Test Files  1 passed (1)
+      Tests  5 passed (5)
+   Start at  05:24:49
+   Duration  1.24s (transform 201ms, setup 0ms, collect 250ms, tests 68ms, environment 1ms, prepare 332ms)
+

@@ -1,0 +1,5 @@
+
+> nexchain-ui@5.0.0 build
+> tsc -b && vite build
+
+src/pages/Recovery.tsx(105,7): error TS2322: Type 'unknown' is not assignable to type 'ReactNode'.

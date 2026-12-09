@@ -1,0 +1,6 @@
+artifact_location: file:///app/mlruns/302478727018225112
+creation_time: 1791171259558
+experiment_id: '302478727018225112'
+last_update_time: 1791171259558
+lifecycle_stage: active
+name: nexchain-delay-lightgbm-v4

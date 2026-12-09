@@ -1,0 +1,19 @@
+
+> nexchain-ui@5.0.0 test
+> node --test tests/*.test.mjs
+
+✔ strict six-hour threshold (6.165844ms)
+✔ time formatting (0.96492ms)
+✔ CSV BOM, quoted comma and escaped quote (7.181057ms)
+✔ CSV embedded newline (1.055785ms)
+✔ CSV partial file sample drops incomplete record (0.635677ms)
+✔ CSV preview limited to header and five records (0.402736ms)
+✔ empty CSV has no preview (0.513702ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 504.119434

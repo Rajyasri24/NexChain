@@ -1,0 +1,34 @@
+# Separate project/network; no production database, host ports or production volumes.
+services:
+  backend-tests:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile.test
+    volumes:
+      - ./test-reports:/reports
+  backend:
+    build: ./backend
+    environment:
+      DATABASE_URL: sqlite:////tmp/nexchain-browser-test.db
+      SECRET_KEY: browser-test-only-key
+      COOKIE_SECURE: 'false'
+      FRONTEND_ORIGIN: http://frontend:5173
+      OMP_NUM_THREADS: '2'
+  frontend:
+    build: ./frontend
+    environment:
+      VITE_API_URL: /api
+    command: npm run dev -- --config vite.test.config.ts --host 0.0.0.0
+    depends_on:
+      - backend
+  frontend-tests:
+    build: ./frontend
+    command: sh -c 'npm test > /reports/frontend.txt 2>&1; result=$$?; cat /reports/frontend.txt; if [ $$result -ne 0 ]; then exit $$result; fi; npm run test:components > /reports/frontend-components.txt 2>&1; result=$$?; cat /reports/frontend-components.txt; if [ $$result -ne 0 ]; then exit $$result; fi; npm run build > /reports/frontend-build.txt 2>&1; result=$$?; cat /reports/frontend-build.txt; exit $$result'
+    volumes:
+      - ./test-reports:/reports
+  browser:
+    build: ./testing/browser
+    depends_on:
+      - frontend
+    volumes:
+      - ./test-reports:/reports

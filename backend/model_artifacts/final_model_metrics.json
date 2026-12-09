@@ -1,0 +1,32 @@
+{
+  "selected_strategy": "signed_regression",
+  "test_business_metrics": {
+    "mae_hours": 14.163982458370437,
+    "rmse_hours": 23.80810966721917,
+    "r2_positive_delay": 0.09307237530619072,
+    "delayed_orders_mae_hours": 21.39433627417068,
+    "within_12h_pct": 60.688924218335984,
+    "within_24h_pct": 76.47058823529412,
+    "within_48h_pct": 96.09962904080551,
+    "median_abs_error_hours": 0.010529919058694812,
+    "p90_abs_error_hours": 48.0,
+    "delayed_accuracy_pct": 72.37943826179121,
+    "delayed_precision_pct": 89.74936637566883,
+    "delayed_recall_pct": 58.70326026892614,
+    "delayed_f1_pct": 70.97995545657015,
+    "delayed_roc_auc_pct": null,
+    "mae_hours_ci95_low": 13.813684625521768,
+    "mae_hours_ci95_high": 14.609314084535043
+  },
+  "test_signed_metrics": {
+    "mae_hours": 22.873681908419755,
+    "rmse_hours": 30.279347246314938,
+    "r2": 0.2878886382242881
+  },
+  "leakage_canary_r2": -0.0841570022640663,
+  "deployment_artifacts": [
+    "delay_final_signed_regression_seed17.txt",
+    "delay_final_signed_regression_seed42.txt",
+    "delay_final_signed_regression_seed73.txt"
+  ]
+}

@@ -1,0 +1,14 @@
+artifact_uri: file:///app/mlruns/302478727018225112/0e1a44ae63ac4f4689c6a0b2f2806dcd/artifacts
+end_time: 1791171262964
+entry_point_name: ''
+experiment_id: '302478727018225112'
+lifecycle_stage: active
+run_id: 0e1a44ae63ac4f4689c6a0b2f2806dcd
+run_name: indecisive-hare-238
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1791171259886
+status: 3
+tags: []
+user_id: root

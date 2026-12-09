@@ -1,0 +1,100 @@
+{
+  "dataset": {
+    "name": "DataCo SMART Supply Chain for Big Data Analysis",
+    "doi": "10.17632/8gx2fvg2k6.5",
+    "rows_after_cleaning": 180519
+  },
+  "target": "max(Days for shipping (real) - Days for shipment (scheduled), 0)",
+  "features": [
+    "Days for shipment (scheduled)",
+    "Order Item Quantity",
+    "Sales",
+    "Order Item Discount Rate",
+    "Shipping Mode",
+    "Order Region",
+    "Category Name"
+  ],
+  "categorical_features": [
+    "Shipping Mode",
+    "Order Region",
+    "Category Name"
+  ],
+  "split": {
+    "method": "temporal_70_15_15",
+    "train_rows": 126363,
+    "validation_rows": 27078,
+    "test_rows": 27078,
+    "train_start": "2015-01-01 00:00:00",
+    "train_end": "2017-01-08 02:49:00",
+    "validation_start": "2017-01-08 02:49:00",
+    "validation_end": "2017-06-14 07:19:00",
+    "test_start": "2017-06-14 07:19:00",
+    "test_end": "2018-01-31 23:38:00"
+  },
+  "selected_model": "direct",
+  "hurdle_threshold_internal": 0.55,
+  "best_regression_params": {
+    "objective": "regression_l1",
+    "n_estimators": 299,
+    "learning_rate": 0.06811331504037715,
+    "num_leaves": 23,
+    "max_depth": 8,
+    "min_child_samples": 120,
+    "subsample": 0.7830420692892563,
+    "colsample_bytree": 0.9514654686436023,
+    "reg_alpha": 0.17853805783436125,
+    "reg_lambda": 0.8046850076285323
+  },
+  "validation": {
+    "direct": {
+      "mae": 0.6198465301324159,
+      "rmse": 1.0106952773759057,
+      "r2": 0.0497951808604693,
+      "within_12h_pct": 58.098825614890316,
+      "within_24h_pct": 76.31287391978728
+    },
+    "hurdle": {
+      "mae": 0.6252407203271468,
+      "rmse": 1.0230560461268823,
+      "r2": 0.026411111741113102,
+      "within_12h_pct": 58.19115148829308,
+      "within_24h_pct": 76.39412068838172
+    }
+  },
+  "test": {
+    "baseline_median": {
+      "mae": 0.7761282221729817,
+      "rmse": 1.0440126105769276,
+      "r2": -0.004143648206768047,
+      "within_12h_pct": 34.186424403574854,
+      "within_24h_pct": 92.09321220178744
+    },
+    "direct": {
+      "mae": 0.6201529474108313,
+      "rmse": 1.0060597281076002,
+      "r2": 0.06753640314103593,
+      "within_12h_pct": 57.61503803825985,
+      "within_24h_pct": 76.3498042691484
+    },
+    "hurdle": {
+      "mae": 0.6433493134675048,
+      "rmse": 1.0514537214209527,
+      "r2": -0.018508555174649555,
+      "within_12h_pct": 57.29005096388212,
+      "within_24h_pct": 76.0395893345151
+    },
+    "selected": {
+      "mae": 0.6201529474108313,
+      "rmse": 1.0060597281076002,
+      "r2": 0.06753640314103593,
+      "within_12h_pct": 57.61503803825985,
+      "within_24h_pct": 76.3498042691484
+    },
+    "relative_mae_improvement_vs_baseline_pct": 20.09658588698853
+  },
+  "notes": [
+    "Delivery Status, Late_delivery_risk, and actual shipping duration are never used as predictors.",
+    "The internal late/not-late gate is not exposed as a user-facing probability or risk score.",
+    "Model selection is based on validation MAE; the final test period is held out for unbiased reporting."
+  ]
+}

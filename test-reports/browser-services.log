@@ -1,0 +1,15 @@
+﻿frontend-1  | 
+frontend-1  | > nexchain-ui@5.0.0 dev
+frontend-1  | > vite --config vite.test.config.ts --host 0.0.0.0
+frontend-1  | 
+frontend-1  | 
+frontend-1  |   VITE v7.3.8  ready in 916 ms
+frontend-1  | 
+frontend-1  |   Γ₧£  Local:   http://localhost:5173/
+frontend-1  |   Γ₧£  Network: http://172.20.0.3:5173/
+backend-1   | /usr/local/lib/python3.12/site-packages/langgraph/cache/base/__init__.py:8: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+backend-1   |   from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+backend-1   | INFO:     Started server process [1]
+backend-1   | INFO:     Waiting for application startup.
+backend-1   | INFO:     Application startup complete.
+backend-1   | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
