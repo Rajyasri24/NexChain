@@ -130,3 +130,10 @@ The app runs immediately using a bundled demo model. For the MSc experiment, tra
 - Docker / Docker Compose
 
 No paid LLM/API key is required, and no composite/artificial risk score is used.
+
+## Project Developers
+
+NexChain was collaboratively developed by:
+
+- [Rajyasri S](https://github.com/Rajyasri24)
+- [Tanushree A](https://github.com/tanushreea2309-cmd)
